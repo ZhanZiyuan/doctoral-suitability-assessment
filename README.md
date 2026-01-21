@@ -9,6 +9,7 @@
     <b>English</b> | <a href="./README_zh.md">简体中文</a>
 </p>
 
+[![GitHub deployments](https://img.shields.io/github/deployments/ZhanZiyuan/doctoral-suitability-assessment/Production)](https://github.com/ZhanZiyuan/doctoral-suitability-assessment/deployments)
 [![GitHub last commit](https://img.shields.io/github/last-commit/ZhanZiyuan/doctoral-suitability-assessment)](https://github.com/ZhanZiyuan/doctoral-suitability-assessment/commits/main/)
 [![GitHub License](https://img.shields.io/github/license/ZhanZiyuan/doctoral-suitability-assessment)](https://github.com/ZhanZiyuan/doctoral-suitability-assessment/blob/main/LICENSE)
 [![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/ZhanZiyuan/doctoral-suitability-assessment/total)](https://github.com/ZhanZiyuan/doctoral-suitability-assessment/releases)

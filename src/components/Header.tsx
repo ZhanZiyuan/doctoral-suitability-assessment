@@ -16,15 +16,15 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 print-hidden">
-      <div className="container flex h-14 items-center">
-        <div className="flex items-center justify-start flex-1">
+      <div className="mx-auto flex h-14 max-w-screen-xl items-center justify-between px-4 sm:px-6 lg:px-8">
+        <div className="flex items-center">
           <Link href="/" className="flex items-center">
             <GraduationCap className="h-6 w-6 mr-2 text-primary" />
             <span className="font-bold font-headline">{t('app-title')}</span>
           </Link>
         </div>
 
-        <div className="flex items-center justify-end flex-1 space-x-1">
+        <div className="flex items-center space-x-1">
           <Link href="/">
             <Button variant="ghost" size="icon" aria-label="Home">
               <Home className="h-5 w-5" />
